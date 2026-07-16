@@ -1,0 +1,40 @@
+cabal-version:      3.4
+name:               pms-hs-cabal-project
+version:            0.1.0.0
+license:            NONE
+author:             phoityne.hs@gmail.com
+maintainer:         phoityne.hs@gmail.com
+build-type:         Simple
+extra-doc-files:    CHANGELOG.md
+
+common warnings
+    ghc-options: -Wall
+
+library
+    import:           warnings
+    exposed-modules:  Calculator
+    build-depends:    base ^>=4.18.0.0
+    hs-source-dirs:   src
+    default-language: Haskell2010
+
+executable pms-hs-cabal-project
+    import:           warnings
+    main-is:          Main.hs
+    build-depends:
+        base ^>=4.18.0.0
+      , pms-hs-cabal-project
+    hs-source-dirs:   app
+    default-language: Haskell2010
+
+test-suite pms-hs-cabal-project-test
+    type:             exitcode-stdio-1.0
+    hs-source-dirs:   test
+    main-is:          Spec.hs
+    other-modules:    CalculatorSpec
+    build-depends:
+        base ^>=4.18.0.0
+      , pms-hs-cabal-project
+      , hspec        >= 2.7
+      , hspec-discover >= 2.7
+    build-tool-depends: hspec-discover:hspec-discover
+    default-language: Haskell2010
