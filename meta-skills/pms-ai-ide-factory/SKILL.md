@@ -1,5 +1,5 @@
 ---
-name: <skill-name>
+name: pms-ai-ide-factory
 description: Use this skill when working on a <language> project, including starting a new project from scratch. Activates a REPL-Driven Development (RDD) agent that uses <REPL> via pty-mcp-server for interactive type checking, API discovery, debugging, and code generation. Loads the detected language adapter, toolchain adapter, ecosystem adapter, and editor adapter before taking any action.
 ---
 
