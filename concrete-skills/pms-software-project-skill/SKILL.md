@@ -1,5 +1,5 @@
 ---
-name: software-project-skill
+name: pms-software-project-skill
 version: 1.0.0
 generated_by: pms-ai-management-scaffold
 generated_at: 2026-06-28
@@ -35,7 +35,7 @@ Create the following folders under the project root:
 ├── prompts/
 │   └── templates/
 └── skills/
-    └── software-project-skill/   ← (optional; can be deleted after initialization)
+    └── pms-software-project-skill/   ← (optional; can be deleted after initialization)
 ```
 
 > Note: The `skills/` folder is optional. It is safe to delete after initialization.

@@ -17,9 +17,9 @@ pms-skills/
 │         └── SKILL.md
 │
 ├── concrete-skills/              # [Execution Layer] Production-ready agent skills
-│   ├── software-project-skill/    # T-01: Tailored software PM instructions
+│   ├── pms-software-project-skill/    # T-01: Tailored software PM instructions
 │   │     └── SKILL.md
-│   └── scrum-skill/               # T-03: Agile Scrum execution protocols
+│   └── pms-scrum-project-skill/               # T-03: Agile Scrum execution protocols
 │         └── SKILL.md             # (Additional skills: T-04 to T-06)
 │
 └── workspace-instance/           # [Sandbox Layer] Verification & output evidence
@@ -76,7 +76,7 @@ When configuring your project-local or global agent skills folder (`.agents/skil
 
 ```bash
 # Correct indexing layout:
-ln -s /path/to/pms-skills/concrete-skills/software-project-skill ~/.agents/skills/software-project-skill
+ln -s /path/to/pms-skills/concrete-skills/pms-software-project-skill ~/.agents/skills/pms-software-project-skill
 
 ```
 

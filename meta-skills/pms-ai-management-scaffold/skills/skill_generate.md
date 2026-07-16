@@ -67,7 +67,7 @@ For items with file_split = split:
 
 | Placeholder | Value |
 |-------------|-------|
-| `{{SKILL_NAME}}` | Skill identifier (e.g. `software-project-skill`) — used in YAML `name:` field |
+| `{{SKILL_NAME}}` | Skill identifier (e.g. `pms-software-project-skill`) — used in YAML `name:` field |
 | `{{PROJECT_NAME}}` | Human-readable project/domain name (e.g. `Software Project (CPA)`) — used in YAML `description:` and headings |
 | `{{ITEM_TYPE}}` | Management item name (e.g. `PB`, `CR`) |
 | `{{ITEM_TYPE_LOWER}}` | Lowercase snake_case (for file names, e.g. `pb`, `cr`) |
@@ -120,7 +120,7 @@ For items with file_split = split:
 - Do NOT include: a generic `STATUS.md` (redundant if item-specific STATUS files exist)
 - Do NOT include: child-item STATUS files (e.g. `cr_STATUS.md` is created by `pb_open.md`, not at initialization)
 
-**`{{SKILL_NAME}}`**: Use the output folder name as-is (e.g. `software-project-skill`).
+**`{{SKILL_NAME}}`**: Use the output folder name as-is (e.g. `pms-software-project-skill`).
 
 **`{{PROJECT_NAME}}`**: Derive from the domain name collected in Phase 1.
 

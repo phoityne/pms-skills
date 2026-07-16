@@ -1,6 +1,6 @@
 # Project Management Guide
 
-This project is managed using the **software-project-skill**.
+This project is managed using the **pms-software-project-skill**.
 
 All management operations are performed by reading the prompt files
 listed below. Do not perform management operations without first reading
@@ -53,5 +53,5 @@ the corresponding prompt file.
 ├── work/
 │   └── PB-XXXX_<title>/   ← one folder per PB
 └── skills/                ← (optional; can be deleted after initialization)
-    └── software-project-skill/
+    └── pms-software-project-skill/
 ```

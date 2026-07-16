@@ -13,7 +13,7 @@ Last Updated: 2026-06-28
 | Domain | CPA Development (Software Project) |
 | Management Item | PB (simple), CR (split: overview / requirements / design / dev_loop / close) |
 | Meta Skill | `work/pms-skills/meta-skills/pms-ai-management-scaffold/` |
-| Concrete Skill Output Destination | `work/pms-skills/generated-skills/software-project-skill/` |
+| Concrete Skill Output Destination | `work/pms-skills/generated-skills/pms-software-project-skill/` |
 | Workspace | `work/pms-skills/generated-workspace/t01-software-project/` |
 
 ---
@@ -83,7 +83,7 @@ Phase C: Execute and Verify Management Operations according to AGENTS.md of the 
 #### Generated File List
 
 ```
-generated-skills/software-project-skill/
+generated-skills/pms-software-project-skill/
 ├── SKILL.md
 ├── prompts/
 │   ├── pb_open.md
